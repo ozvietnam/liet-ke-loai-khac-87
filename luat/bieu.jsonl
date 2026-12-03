@@ -1,0 +1,1483 @@
+{"id": "bieu:87#1", "text": "Xe trừ phương tiện chạy trên đường sắt hoặc đường tàu điện, và các bộ phận và phụ kiện của chúng"}
+{"id": "bieu:8701#1", "text": "Xe kéo (trừ xe kéo thuộc nhóm 87.09)"}
+{"id": "bieu:870110#1", "text": "- Máy kéo trục đơn:"}
+{"id": "bieu:8701101#1", "text": "- - Công suất không quá 22,5 kW, có hoặc không hoạt động bằng điện:"}
+{"id": "bieu:87011011#1", "text": "- - - Dùng cho nông nghiệp"}
+{"id": "bieu:87011019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8701109#1", "text": "- - Loại khác:"}
+{"id": "bieu:87011091#1", "text": "- - - Dùng cho nông nghiệp"}
+{"id": "bieu:87011099#1", "text": "- - - Loại khác"}
+{"id": "bieu:87012#1", "text": "- Ô tô đầu kéo dùng để kéo sơ mi rơ moóc (1):"}
+{"id": "bieu:870121#1", "text": "- - Loại chỉ sử dụng động cơ đốt trong kiểu piston cháy do nén (diesel hoặc bán diesel):"}
+{"id": "bieu:87012110#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87012190#1", "text": "- - - Loại khác"}
+{"id": "bieu:870122#1", "text": "- - Loại kết hợp động cơ đốt trong kiểu piston cháy do nén (diesel hoặc bán diesel) và động cơ điện để tạo động lực:"}
+{"id": "bieu:87012210#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87012290#1", "text": "- - - Loại khác"}
+{"id": "bieu:870123#1", "text": "- - Loại kết hợp động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện và động cơ điện để tạo động lực:"}
+{"id": "bieu:87012310#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87012390#1", "text": "- - - Loại khác"}
+{"id": "bieu:870124#1", "text": "- - Loại chỉ sử dụng động cơ điện để tạo động lực:"}
+{"id": "bieu:87012410#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87012490#1", "text": "- - - Loại khác"}
+{"id": "bieu:870129#1", "text": "- - Loại khác:"}
+{"id": "bieu:87012910#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87012990#1", "text": "- - - Loại khác"}
+{"id": "bieu:870130#1", "text": "- Xe kéo bánh xích"}
+{"id": "bieu:87013000#1", "text": "- Xe kéo bánh xích"}
+{"id": "bieu:87019#1", "text": "- Loại khác, có công suất máy:"}
+{"id": "bieu:870191#1", "text": "- - Không quá 18 kW:"}
+{"id": "bieu:87019110#1", "text": "- - - Máy kéo nông nghiệp"}
+{"id": "bieu:87019190#1", "text": "- - - Loại khác"}
+{"id": "bieu:870192#1", "text": "- - Trên 18 kW nhưng không quá 37 kW:"}
+{"id": "bieu:87019210#1", "text": "- - - Máy kéo nông nghiệp"}
+{"id": "bieu:87019290#1", "text": "- - - Loại khác"}
+{"id": "bieu:870193#1", "text": "- - Trên 37 kW nhưng không quá 75 kW:"}
+{"id": "bieu:87019310#1", "text": "- - - Máy kéo nông nghiệp"}
+{"id": "bieu:87019390#1", "text": "- - - Loại khác"}
+{"id": "bieu:870194#1", "text": "- - Trên 75 kW nhưng không quá 130 kW:"}
+{"id": "bieu:87019410#1", "text": "- - - Máy kéo nông nghiệp"}
+{"id": "bieu:87019490#1", "text": "- - - Loại khác"}
+{"id": "bieu:870195#1", "text": "- - Trên 130 kW:"}
+{"id": "bieu:87019510#1", "text": "- - - Máy kéo nông nghiệp"}
+{"id": "bieu:87019590#1", "text": "- - - Loại khác"}
+{"id": "bieu:8702#1", "text": "Xe có động cơ chở 10 người trở lên, kể cả lái xe"}
+{"id": "bieu:870210#1", "text": "- Loại chỉ sử dụng động cơ đốt trong kiểu piston cháy do nén (diesel hoặc bán diesel):"}
+{"id": "bieu:870210:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87021010#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702104#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses):"}
+{"id": "bieu:87021041#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87021042#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87021049#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87021050#1", "text": "- - - Loại khác"}
+{"id": "bieu:870210:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87021060#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702107#1", "text": "- - - Loại khác, chở từ 30 người trở lên và được thiết kế đặc biệt để sử dụng trong sân bay (SEN):"}
+{"id": "bieu:87021071#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87021072#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87021079#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702108#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87021081#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87021082#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87021089#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702109#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87021091#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87021099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870220#1", "text": "- Loại kết hợp động cơ đốt trong kiểu piston cháy do nén (diesel hoặc bán diesel) và động cơ điện để tạo động lực:"}
+{"id": "bieu:870220:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87022010#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702202#1", "text": "- - - Loại khác, chở từ 30 người trở lên:"}
+{"id": "bieu:87022022#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87022023#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87022029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702203#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87022031#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87022032#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87022039#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702204#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87022041#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87022049#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870220:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87022050#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702206#1", "text": "- - - Loại khác, chở từ 30 người trở lên và được thiết kế đặc biệt để sử dụng trong sân bay (SEN):"}
+{"id": "bieu:87022061#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87022062#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87022069#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702207#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87022071#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) từ 6 tấn trở lên nhưng không quá 18 tấn"}
+{"id": "bieu:87022072#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87022079#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702209#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87022091#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87022099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870230#1", "text": "- Loại kết hợp động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện và động cơ điện để tạo động lực:"}
+{"id": "bieu:870230:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87023010#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702302#1", "text": "- - - Loại khác, chở từ 30 người trở lên:"}
+{"id": "bieu:87023021#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87023029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702303#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87023031#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87023039#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702304#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87023041#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87023049#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870230:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87023050#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702306#1", "text": "- - - Loại khác, chở từ 30 người trở lên và được thiết kế đặc biệt để sử dụng trong sân bay (SEN):"}
+{"id": "bieu:87023061#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87023069#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702307#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87023071#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87023079#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702309#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87023091#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87023099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870240#1", "text": "- Loại chỉ sử dụng động cơ điện để tạo động lực:"}
+{"id": "bieu:870240:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87024010#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702402#1", "text": "- - - Loại khác, chở từ 30 người trở lên:"}
+{"id": "bieu:87024021#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87024029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702403#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87024031#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87024039#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702404#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87024041#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87024049#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870240:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87024050#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702406#1", "text": "- - - Loại khác, chở từ 30 người trở lên và được thiết kế đặc biệt để sử dụng trong sân bay (SEN):"}
+{"id": "bieu:87024061#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87024069#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702407#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87024071#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87024079#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702409#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87024091#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87024099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870290#1", "text": "- Loại khác:"}
+{"id": "bieu:870290:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87029010#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702902#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses), chở từ 30 người trở lên:"}
+{"id": "bieu:87029021#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87029029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870290:td1:td1#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87029031#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87029032#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87029033#1", "text": "- - - Loại khác, có khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87029039#1", "text": "- - - Loại khác"}
+{"id": "bieu:870290:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87029040#1", "text": "- - - Ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:8702905#1", "text": "- - - Ô tô khách, chở từ 30 người trở lên và được thiết kế đặc biệt để sử dụng trong sân bay (SEN):"}
+{"id": "bieu:87029051#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87029059#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702906#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác, chở từ 30 người trở lên:"}
+{"id": "bieu:87029061#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87029069#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8702907#1", "text": "- - - Ô tô khách (1) (motor coaches, buses hoặc minibuses) khác:"}
+{"id": "bieu:87029071#1", "text": "- - - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 24 tấn"}
+{"id": "bieu:87029079#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87029080#1", "text": "- - - Loại khác, có khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87029090#1", "text": "- - - Loại khác"}
+{"id": "bieu:8703#1", "text": "Ô tô và các loại xe khác có động cơ được thiết kế chủ yếu để chở người (trừ các loại thuộc nhóm 87.02), kể cả ô tô chở người có khoang hành lý chung (station wagons) và ô tô đua"}
+{"id": "bieu:870310#1", "text": "- Xe được thiết kế đặc biệt để đi trên tuyết; xe chơi gôn (golf car) và các loại xe tương tự:"}
+{"id": "bieu:87031010#1", "text": "- - Xe chơi gôn (kể cả xe golf buggies) và các loại xe tương tự"}
+{"id": "bieu:87031090#1", "text": "- - Loại khác"}
+{"id": "bieu:87032#1", "text": "- Loại xe khác, chỉ sử dụng động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện:"}
+{"id": "bieu:870321#1", "text": "- - Dung tích xi lanh không quá 1.000 cc:"}
+{"id": "bieu:870321:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87032111#1", "text": "- - - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87032112#1", "text": "- - - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87032113#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032114#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87032115#1", "text": "- - - - Ô tô kiểu Sedan (SEN)(1)"}
+{"id": "bieu:8703212#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87032121#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032129#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8703213#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87032131#1", "text": "- - - - - Xe 3 bánh (SEN)"}
+{"id": "bieu:87032139#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870321:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87032141#1", "text": "- - - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87032142#1", "text": "- - - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87032143#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032144#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87032145#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:8703215#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87032151#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032159#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8703219#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87032191#1", "text": "- - - - - Xe 3 bánh (SEN)"}
+{"id": "bieu:87032199#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870322#1", "text": "- - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc:"}
+{"id": "bieu:870322:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87032211#1", "text": "- - - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87032212#1", "text": "- - - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87032213#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032214#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87032215#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87032216#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87032217#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:8703222#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87032221#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032229#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87032230#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870322:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87032241#1", "text": "- - - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87032242#1", "text": "- - - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87032243#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032244#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87032245#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87032246#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87032247#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:8703225#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87032251#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032259#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87032290#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870323#1", "text": "- - Dung tích xilanh trên 1.500 cc nhưng không quá 3.000 cc:"}
+{"id": "bieu:870323:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87032311#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032312#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87032313#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87032314#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:8703232#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87032321#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87032322#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032323#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87032324#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870323:td1:td1#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87032331#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87032332#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032333#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87032334#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870323:td1:td2#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87032335#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032336#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703234#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87032341#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032342#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870323:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87032351#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032352#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87032353#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87032354#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:870323:td2:td1#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87032355#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87032356#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032357#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87032358#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870323:td2:td2#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87032361#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87032362#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032363#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87032364#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870323:td2:td3#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87032365#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87032366#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032367#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87032368#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:8703237#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87032371#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87032372#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87032373#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87032374#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870324#1", "text": "- - Dung tích xi lanh trên 3.000 cc:"}
+{"id": "bieu:870324:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87032411#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032412#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87032413#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87032414#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87032415#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:8703242#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87032421#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032429#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87032430#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870324:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87032441#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87032442#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87032443#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87032444#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:870324:td2:td1#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87032445#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032449#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8703245#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87032451#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032459#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8703246#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87032461#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87032469#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87033#1", "text": "- Xe khác, loại chỉ sử dụng động cơ đốt trong kiểu piston cháy do nén (diesel hoặc bán diesel):"}
+{"id": "bieu:870331#1", "text": "- - Dung tích xi lanh không quá 1.500 cc:"}
+{"id": "bieu:870331:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87033111#1", "text": "- - - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87033112#1", "text": "- - - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87033113#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87033114#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87033115#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87033116#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87033117#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:8703312#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87033121#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87033129#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8703313#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87033131#1", "text": "- - - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87033139#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870331:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87033141#1", "text": "- - - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87033142#1", "text": "- - - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87033143#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87033144#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87033145#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87033146#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87033147#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:8703315#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van):"}
+{"id": "bieu:87033151#1", "text": "- - - - - Loại bốn bánh chủ động"}
+{"id": "bieu:87033159#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8703319#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87033191#1", "text": "- - - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87033199#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870332#1", "text": "- - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.500 cc:"}
+{"id": "bieu:870332:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87033211#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87033212#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87033213#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87033214#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:8703322#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87033221#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033222#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033223#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870332:td1:td1#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87033231#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033232#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033233#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870332:td1:td2#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87033234#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033235#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033236#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703324#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87033241#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033242#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033243#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870332:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87033251#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87033252#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87033253#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87033254#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:8703326#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87033261#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033262#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033263#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870332:td2:td1#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87033271#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033272#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033273#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870332:td2:td2#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87033274#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033275#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033276#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703328#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87033281#1", "text": "- - - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87033282#1", "text": "- - - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87033283#1", "text": "- - - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870333#1", "text": "- - Dung tích xi lanh trên 2.500 cc:"}
+{"id": "bieu:870333:td1#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87033311#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87033312#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87033313#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87033314#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:8703332#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87033321#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87033322#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870333:td1:td1#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87033331#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87033332#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870333:td1:td2#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87033333#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87033334#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:87033340#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870333:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87033351#1", "text": "- - - - Ô tô cứu thương"}
+{"id": "bieu:87033352#1", "text": "- - - - Ô tô tang lễ"}
+{"id": "bieu:87033353#1", "text": "- - - - Ô tô chở phạm nhân"}
+{"id": "bieu:87033354#1", "text": "- - - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:8703336#1", "text": "- - - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87033361#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87033362#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703337#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87033371#1", "text": "- - - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87033372#1", "text": "- - - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:87033380#1", "text": "- - - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động"}
+{"id": "bieu:87033390#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870340#1", "text": "- Xe khác, loại kết hợp động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện và động cơ điện để tạo động lực, trừ loại có khả năng nạp điện từ nguồn điện bên ngoài:"}
+{"id": "bieu:870340:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87034011#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87034012#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87034013#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87034014#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87034015#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:870340:td1:td1#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87034016#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87034017#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870340:td1:td2#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87034018#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87034019#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034021#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870340:td1:td3#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87034022#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87034023#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034024#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870340:td1:td4#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87034025#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87034026#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870340:td1:td5#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87034027#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87034028#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870340:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87034031#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:870340:td2:td1#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles):"}
+{"id": "bieu:87034032#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034033#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc"}
+{"id": "bieu:870340:td2:td2#1", "text": "- - - Ô tô cứu thương:"}
+{"id": "bieu:87034034#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034035#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034036#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8703404#1", "text": "- - - Ô tô tang lễ:"}
+{"id": "bieu:87034041#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034042#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034043#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87034044#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034045#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87034046#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034047#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870340:td2:td3#1", "text": "- - - Ô tô chở phạm nhân:"}
+{"id": "bieu:87034051#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034052#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034053#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87034054#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034055#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870340:td2:td4#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87034056#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87034057#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034058#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703406#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87034061#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034062#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034063#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87034064#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034065#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87034066#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034067#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, loại bốn bánh chủ động"}
+{"id": "bieu:87034068#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, không phải loại bốn bánh chủ động"}
+{"id": "bieu:8703407#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87034071#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034072#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034073#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87034074#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034075#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87034076#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034077#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703408#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87034081#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034082#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034083#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87034084#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034085#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87034086#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034087#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703409#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87034091#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87034092#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87034093#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87034094#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87034095#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87034096#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87034097#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, loại bốn bánh chủ động"}
+{"id": "bieu:87034098#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, không phải loại bốn bánh chủ động"}
+{"id": "bieu:870350#1", "text": "- Xe khác, loại kết hợp động cơ đốt trong kiểu piston đốt cháy do nén (diesel hoặc bán diesel) và động cơ điện để tạo động lực, trừ loại có khả năng nạp điện từ nguồn điện bên ngoài:"}
+{"id": "bieu:870350:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87035011#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87035012#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87035013#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87035014#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87035015#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:870350:td1:td1#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87035016#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87035017#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870350:td1:td2#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87035018#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87035019#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035021#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870350:td1:td3#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87035022#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87035023#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035024#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870350:td1:td4#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87035025#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87035026#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870350:td1:td5#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87035027#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87035028#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870350:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87035031#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:870350:td2:td1#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles):"}
+{"id": "bieu:87035032#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035033#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc"}
+{"id": "bieu:870350:td2:td2#1", "text": "- - - Ô tô cứu thương:"}
+{"id": "bieu:87035034#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87035035#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035036#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:8703504#1", "text": "- - - Ô tô tang lễ:"}
+{"id": "bieu:87035041#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035042#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87035043#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87035044#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035045#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035046#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87035047#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870350:td2:td3#1", "text": "- - - Ô tô chở phạm nhân:"}
+{"id": "bieu:87035051#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035052#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87035053#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87035054#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035055#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870350:td2:td4#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87035056#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87035057#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035058#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703506#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87035061#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035062#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87035063#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87035064#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035065#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035066#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87035067#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703507#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87035071#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035072#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87035073#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87035074#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035075#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035076#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87035077#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703508#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87035081#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035082#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87035083#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87035084#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035085#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035086#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87035087#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703509#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87035091#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87035092#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87035093#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87035094#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87035095#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87035096#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87035097#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870360#1", "text": "- Xe khác, loại kết hợp động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện và động cơ điện để tạo động lực, có khả năng nạp điện từ nguồn điện bên ngoài:"}
+{"id": "bieu:870360:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87036011#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87036012#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87036013#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87036014#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87036015#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:870360:td1:td1#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87036016#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87036017#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870360:td1:td2#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87036018#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87036019#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036021#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870360:td1:td3#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87036022#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87036023#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036024#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870360:td1:td4#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87036025#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87036026#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870360:td1:td5#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87036027#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87036028#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870360:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87036031#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:870360:td2:td1#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles):"}
+{"id": "bieu:87036032#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036033#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc"}
+{"id": "bieu:870360:td2:td2#1", "text": "- - - Ô tô cứu thương:"}
+{"id": "bieu:87036034#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036035#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036036#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8703604#1", "text": "- - - Ô tô tang lễ:"}
+{"id": "bieu:87036041#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036042#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036043#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87036044#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036045#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87036046#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036047#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870360:td2:td3#1", "text": "- - - Ô tô chở phạm nhân:"}
+{"id": "bieu:87036051#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036052#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036053#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87036054#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036055#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870360:td2:td4#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87036056#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87036057#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036058#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703606#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87036061#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036062#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036063#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87036064#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036065#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87036066#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036067#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, loại bốn bánh chủ động"}
+{"id": "bieu:87036068#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, không phải loại bốn bánh chủ động"}
+{"id": "bieu:8703607#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87036071#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036072#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036073#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87036074#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036075#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87036076#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036077#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703608#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87036081#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036082#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036083#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87036084#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036085#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87036086#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036087#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703609#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87036091#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87036092#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87036093#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87036094#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87036095#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87036096#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87036097#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, loại bốn bánh chủ động"}
+{"id": "bieu:87036098#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc, không phải loại bốn bánh chủ động"}
+{"id": "bieu:870370#1", "text": "- Xe khác, loại kết hợp động cơ đốt trong kiểu piston đốt cháy do nén (diesel hoặc bán diesel) và động cơ điện để tạo động lực, có khả năng nạp điện từ nguồn điện bên ngoài:"}
+{"id": "bieu:870370:td1#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87037011#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87037012#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87037013#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87037014#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87037015#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:870370:td1:td1#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87037016#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87037017#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870370:td1:td2#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87037018#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87037019#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037021#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870370:td1:td3#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87037022#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87037023#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037024#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870370:td1:td4#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87037025#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87037026#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870370:td1:td5#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87037027#1", "text": "- - - - Dung tích xi lanh không quá 2.000 cc"}
+{"id": "bieu:87037028#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:870370:td2#1", "text": "- - Loại khác:"}
+{"id": "bieu:87037031#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:870370:td2:td1#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles):"}
+{"id": "bieu:87037032#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037033#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc"}
+{"id": "bieu:870370:td2:td2#1", "text": "- - - Ô tô cứu thương:"}
+{"id": "bieu:87037034#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87037035#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037036#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:8703704#1", "text": "- - - Ô tô tang lễ:"}
+{"id": "bieu:87037041#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037042#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87037043#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87037044#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037045#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037046#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87037047#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870370:td2:td3#1", "text": "- - - Ô tô chở phạm nhân:"}
+{"id": "bieu:87037051#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037052#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87037053#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87037054#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037055#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc"}
+{"id": "bieu:870370:td2:td4#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes):"}
+{"id": "bieu:87037056#1", "text": "- - - - Dung tích xi lanh không quá 1.500 cc"}
+{"id": "bieu:87037057#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037058#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc"}
+{"id": "bieu:8703706#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1):"}
+{"id": "bieu:87037061#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037062#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87037063#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87037064#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037065#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037066#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87037067#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703707#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), loại bốn bánh chủ động:"}
+{"id": "bieu:87037071#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037072#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87037073#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87037074#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037075#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037076#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87037077#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703708#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van), không phải loại bốn bánh chủ động:"}
+{"id": "bieu:87037081#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037082#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87037083#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87037084#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037085#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037086#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87037087#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:8703709#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87037091#1", "text": "- - - - Dung tích xi lanh không quá 1.000 cc"}
+{"id": "bieu:87037092#1", "text": "- - - - Dung tích xi lanh trên 1.000 cc nhưng không quá 1.500 cc"}
+{"id": "bieu:87037093#1", "text": "- - - - Dung tích xi lanh trên 1.500 cc nhưng không quá 1.800 cc"}
+{"id": "bieu:87037094#1", "text": "- - - - Dung tích xi lanh trên 1.800 cc nhưng không quá 2.000 cc"}
+{"id": "bieu:87037095#1", "text": "- - - - Dung tích xi lanh trên 2.000 cc nhưng không quá 2.500 cc"}
+{"id": "bieu:87037096#1", "text": "- - - - Dung tích xi lanh trên 2.500 cc nhưng không quá 3.000 cc"}
+{"id": "bieu:87037097#1", "text": "- - - - Dung tích xi lanh trên 3.000 cc"}
+{"id": "bieu:870380#1", "text": "- Xe khác, loại chỉ sử dụng động cơ điện để tạo động lực:"}
+{"id": "bieu:8703801#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87038011#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87038012#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87038013#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87038014#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87038015#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:87038016#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87038017#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:87038018#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van)"}
+{"id": "bieu:87038019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8703809#1", "text": "- - Loại khác:"}
+{"id": "bieu:87038091#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87038092#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87038093#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87038094#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87038095#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:87038096#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87038097#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:87038098#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van)"}
+{"id": "bieu:87038099#1", "text": "- - - Loại khác"}
+{"id": "bieu:870390#1", "text": "- Loại khác:"}
+{"id": "bieu:8703901#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87039011#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87039012#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87039013#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87039014#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87039015#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:87039016#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87039017#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:87039018#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van)"}
+{"id": "bieu:87039019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8703909#1", "text": "- - Loại khác:"}
+{"id": "bieu:87039091#1", "text": "- - - Xe đua cỡ nhỏ (SEN)"}
+{"id": "bieu:87039092#1", "text": "- - - Xe địa hình ATV (All-Terrain Vehicles)"}
+{"id": "bieu:87039093#1", "text": "- - - Ô tô cứu thương"}
+{"id": "bieu:87039094#1", "text": "- - - Ô tô tang lễ"}
+{"id": "bieu:87039095#1", "text": "- - - Ô tô chở phạm nhân"}
+{"id": "bieu:87039096#1", "text": "- - - Ô tô nhà ở lưu động (có nội thất được thiết kế như căn hộ) (Motor-homes)"}
+{"id": "bieu:87039097#1", "text": "- - - Ô tô kiểu Sedan (SEN) (1)"}
+{"id": "bieu:87039098#1", "text": "- - - Ô tô khác (kể cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van)"}
+{"id": "bieu:87039099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8704#1", "text": "Xe có động cơ dùng để chở hàng"}
+{"id": "bieu:870410#1", "text": "- Xe tự đổ được thiết kế để sử dụng trên các loại đường không phải đường quốc lộ:"}
+{"id": "bieu:8704101#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87041013#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn"}
+{"id": "bieu:87041014#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87041015#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 10 tấn nhưng không quá 20 tấn"}
+{"id": "bieu:87041016#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn nhưng không quá 24 tấn"}
+{"id": "bieu:87041017#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn nhưng không quá 45 tấn"}
+{"id": "bieu:87041018#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn"}
+{"id": "bieu:8704103#1", "text": "- - Loại khác:"}
+{"id": "bieu:87041031#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn"}
+{"id": "bieu:87041032#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87041033#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 10 tấn nhưng không quá 20 tấn"}
+{"id": "bieu:87041034#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn nhưng không quá 24 tấn"}
+{"id": "bieu:87041035#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn nhưng không quá 38 tấn"}
+{"id": "bieu:87041036#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 38 tấn nhưng không quá 45 tấn"}
+{"id": "bieu:87041037#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn"}
+{"id": "bieu:87042#1", "text": "- Loại khác, loại chỉ sử dụng động cơ đốt trong kiểu piston đốt cháy do nén (diesel hoặc bán diesel):"}
+{"id": "bieu:870421#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn:"}
+{"id": "bieu:8704211#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87042111#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042112#1", "text": "- - - - Ô tô pick-up (1)"}
+{"id": "bieu:87042113#1", "text": "- - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87042119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8704212#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87042121#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042122#1", "text": "- - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87042123#1", "text": "- - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87042124#1", "text": "- - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87042125#1", "text": "- - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87042126#1", "text": "- - - - Ô tô pick-up (1)"}
+{"id": "bieu:87042127#1", "text": "- - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87042129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870422#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn nhưng không quá 20 tấn:"}
+{"id": "bieu:870422:td1#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 6 tấn:"}
+{"id": "bieu:8704221#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87042211#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042219#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704222#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87042221#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042222#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87042223#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87042224#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87042225#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87042229#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870422:td2#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 20 tấn:"}
+{"id": "bieu:8704223#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87042231#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042239#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870422:td2:td1#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87042241#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042242#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87042243#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87042245#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87042246#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị, khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87042247#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị, khối lượng toàn bộ theo thiết kế (SEN) trên 10 tấn nhưng không quá 20 tấn"}
+{"id": "bieu:8704225#1", "text": "- - - - - Loại khác:"}
+{"id": "bieu:87042251#1", "text": "- - - - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87042259#1", "text": "- - - - - - Loại khác"}
+{"id": "bieu:870423#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn:"}
+{"id": "bieu:870423:td1#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 24 tấn:"}
+{"id": "bieu:8704231#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87042311#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042319#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704232#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87042321#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042322#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87042323#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87042324#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87042325#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87042329#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870423:td2#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn nhưng không quá 45 tấn:"}
+{"id": "bieu:8704235#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87042351#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042359#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704236#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87042361#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042362#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87042363#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87042364#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87042365#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87042366#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87042369#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870423:td3#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn:"}
+{"id": "bieu:8704237#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87042371#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042379#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704238#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87042381#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87042382#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87042384#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87042385#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87042386#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87042389#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87043#1", "text": "- Loại khác, chỉ sử dụng động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện:"}
+{"id": "bieu:870431#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn:"}
+{"id": "bieu:8704311#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87043111#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043112#1", "text": "- - - - Ô tô pick-up (1)"}
+{"id": "bieu:87043113#1", "text": "- - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87043119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8704312#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87043121#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043122#1", "text": "- - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87043123#1", "text": "- - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87043124#1", "text": "- - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87043125#1", "text": "- - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87043126#1", "text": "- - - - Ô tô pick-up (1)"}
+{"id": "bieu:87043127#1", "text": "- - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87043129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870432#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn:"}
+{"id": "bieu:870432:td1#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 6 tấn:"}
+{"id": "bieu:8704321#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87043211#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043219#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704322#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87043221#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043222#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87043223#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87043224#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87043225#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87043229#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870432:td2#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 20 tấn:"}
+{"id": "bieu:8704323#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87043231#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043239#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704324#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87043241#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043242#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87043243#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87043244#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87043245#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87043248#1", "text": "- - - - - Loại khác, khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87043249#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870432:td3#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn nhưng không quá 24 tấn:"}
+{"id": "bieu:8704325#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87043251#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043259#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704326#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87043261#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043262#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87043263#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87043264#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87043265#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87043269#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870432:td4#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn nhưng không quá 45 tấn:"}
+{"id": "bieu:8704327#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87043272#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043279#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704328#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87043281#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043282#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87043283#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87043284#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87043285#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87043286#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87043289#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704329#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn:"}
+{"id": "bieu:8704329:td1#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87043291#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043292#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704329:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87043293#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87043294#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87043295#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87043296#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87043297#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87043298#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87043299#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87044#1", "text": "- Loại khác, kết hợp động cơ đốt trong kiểu piston cháy do nén (diesel hoặc bán diesel) và động cơ điện để tạo động lực:"}
+{"id": "bieu:870441#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn:"}
+{"id": "bieu:8704411#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87044111#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8704412#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87044121#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044122#1", "text": "- - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87044123#1", "text": "- - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87044124#1", "text": "- - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87044125#1", "text": "- - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87044126#1", "text": "- - - - Ô tô pick-up (1)"}
+{"id": "bieu:87044127#1", "text": "- - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87044129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870442#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn nhưng không quá 20 tấn:"}
+{"id": "bieu:870442:td1#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 6 tấn:"}
+{"id": "bieu:8704421#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87044211#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044219#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704422#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87044221#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044222#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87044223#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87044224#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87044225#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87044229#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870442:td2#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 20 tấn:"}
+{"id": "bieu:8704423#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87044231#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044239#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870442:td2:td1#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87044241#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044242#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87044243#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87044245#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87044246#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị, khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87044247#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị, khối lượng toàn bộ theo thiết kế (SEN) trên 10 tấn nhưng không quá 20 tấn"}
+{"id": "bieu:8704425#1", "text": "- - - - - Loại khác:"}
+{"id": "bieu:87044251#1", "text": "- - - - - - Khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87044259#1", "text": "- - - - - - Loại khác"}
+{"id": "bieu:870443#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn:"}
+{"id": "bieu:870443:td1#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 24 tấn:"}
+{"id": "bieu:8704431#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87044311#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044319#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704432#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87044321#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044322#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87044323#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87044324#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87044325#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87044329#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870443:td2#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn nhưng không quá 45 tấn:"}
+{"id": "bieu:8704435#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87044351#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044359#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704436#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87044361#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044362#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87044363#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87044364#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87044365#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87044369#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870443:td3#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn:"}
+{"id": "bieu:8704437#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87044371#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044379#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704438#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87044381#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87044386#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87044389#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87045#1", "text": "- Loại khác, kết hợp động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện và động cơ điện để tạo động lực:"}
+{"id": "bieu:870451#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn:"}
+{"id": "bieu:8704511#1", "text": "- - - Dạng CKD (SEN):"}
+{"id": "bieu:87045111#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8704512#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87045121#1", "text": "- - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045122#1", "text": "- - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87045123#1", "text": "- - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87045124#1", "text": "- - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87045125#1", "text": "- - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87045126#1", "text": "- - - - Ô tô pick-up (1)"}
+{"id": "bieu:87045127#1", "text": "- - - - Xe ba bánh (SEN)"}
+{"id": "bieu:87045129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870452#1", "text": "- - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn:"}
+{"id": "bieu:870452:td1#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 6 tấn:"}
+{"id": "bieu:8704521#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87045211#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045219#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704522#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87045221#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045222#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87045223#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87045224#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87045225#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87045229#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870452:td2#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 20 tấn:"}
+{"id": "bieu:8704523#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87045231#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045239#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704524#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87045241#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045242#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87045243#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87045244#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87045245#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87045248#1", "text": "- - - - - Loại khác, khối lượng toàn bộ theo thiết kế (SEN) trên 6 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87045249#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870452:td3#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn nhưng không quá 24 tấn:"}
+{"id": "bieu:8704525#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87045251#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045259#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704526#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87045261#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045262#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87045263#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87045264#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87045265#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87045269#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870452:td4#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn nhưng không quá 45 tấn:"}
+{"id": "bieu:8704527#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87045272#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045279#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704528#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87045281#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045282#1", "text": "- - - - - Ô tô thu gom phế thải có bộ phận nén phế thải"}
+{"id": "bieu:87045283#1", "text": "- - - - - Ô tô xi téc; ô tô chở xi măng kiểu bồn"}
+{"id": "bieu:87045284#1", "text": "- - - - - Ô tô bọc thép để chở hàng hóa có giá trị"}
+{"id": "bieu:87045285#1", "text": "- - - - - Ô tô chở bùn có thùng rời nâng hạ được(SEN)"}
+{"id": "bieu:87045286#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87045289#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704529#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn:"}
+{"id": "bieu:8704529:td1#1", "text": "- - - - Dạng CKD (SEN):"}
+{"id": "bieu:87045291#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045292#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8704529:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:87045293#1", "text": "- - - - - Ô tô tải đông lạnh (1)"}
+{"id": "bieu:87045294#1", "text": "- - - - - Ô tô tự đổ"}
+{"id": "bieu:87045299#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:870460#1", "text": "- Loại khác, chỉ sử dụng động cơ điện để tạo động lực:"}
+{"id": "bieu:8704601#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87046011#1", "text": "- - - Ô tô pick-up (1)"}
+{"id": "bieu:87046012#1", "text": "- - - Xe ba bánh (SEN)"}
+{"id": "bieu:87046019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8704602#1", "text": "- - Loại khác, khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn:"}
+{"id": "bieu:87046021#1", "text": "- - - Ô tô pick-up (1)"}
+{"id": "bieu:87046022#1", "text": "- - - Xe ba bánh (SEN)"}
+{"id": "bieu:87046029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8704609#1", "text": "- - Loại khác:"}
+{"id": "bieu:87046091#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87046092#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 10 tấn nhưng không quá 20 tấn"}
+{"id": "bieu:87046093#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn nhưng không quá 45 tấn"}
+{"id": "bieu:87046094#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn"}
+{"id": "bieu:870490#1", "text": "- Loại khác:"}
+{"id": "bieu:87049010#1", "text": "- - Dạng CKD (SEN)"}
+{"id": "bieu:8704909#1", "text": "- - Loại khác:"}
+{"id": "bieu:87049091#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) không quá 5 tấn"}
+{"id": "bieu:87049092#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 5 tấn nhưng không quá 10 tấn"}
+{"id": "bieu:87049093#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 10 tấn nhưng không quá 20 tấn"}
+{"id": "bieu:87049094#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 20 tấn nhưng không quá 45 tấn"}
+{"id": "bieu:87049095#1", "text": "- - - Khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn"}
+{"id": "bieu:8705#1", "text": "Xe chuyên dùng có động cơ, trừ các loại được thiết kế chủ yếu dùng để chở người hoặc hàng hóa (ví dụ, xe cứu hộ, xe cần cẩu, xe chữa cháy, xe trộn bê tông, xe quét đường, xe phun tưới, xe sửa chữa lưu động, xe chụp X-quang)"}
+{"id": "bieu:870510#1", "text": "- Xe cần cẩu"}
+{"id": "bieu:87051000#1", "text": "- Xe cần cẩu"}
+{"id": "bieu:870520#1", "text": "- Xe cần trục khoan"}
+{"id": "bieu:87052000#1", "text": "- Xe cần trục khoan"}
+{"id": "bieu:870530#1", "text": "- Xe chữa cháy"}
+{"id": "bieu:87053000#1", "text": "- Xe chữa cháy"}
+{"id": "bieu:870540#1", "text": "- Xe trộn bê tông"}
+{"id": "bieu:87054000#1", "text": "- Xe trộn bê tông"}
+{"id": "bieu:870590#1", "text": "- Loại khác:"}
+{"id": "bieu:87059050#1", "text": "- - Xe làm sạch đường; xe hút bùn, bể phốt; xe y tế lưu động; xe phun tưới các loại"}
+{"id": "bieu:87059060#1", "text": "- - Xe điều chế chất nổ di động (SEN)"}
+{"id": "bieu:87059090#1", "text": "- - Loại khác"}
+{"id": "bieu:8706#1", "text": "Khung gầm đã lắp động cơ, dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05"}
+{"id": "bieu:870600#1", "text": "Khung gầm đã lắp động cơ, dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05"}
+{"id": "bieu:8706001#1", "text": "- Dùng cho xe thuộc nhóm 87.01:"}
+{"id": "bieu:87060011#1", "text": "- - Dùng cho máy kéo nông nghiệp thuộc nhóm 87.01"}
+{"id": "bieu:87060019#1", "text": "- - Loại khác"}
+{"id": "bieu:8706002#1", "text": "- Dùng cho xe thuộc nhóm 87.02:"}
+{"id": "bieu:87060021#1", "text": "- - Dùng cho ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:87060022#1", "text": "- - Loại khác, dùng cho xe có khối lượng toàn bộ theo thiết kế (SEN) không quá 24 tấn"}
+{"id": "bieu:87060023#1", "text": "- - Loại khác, dùng cho xe có khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:8706003#1", "text": "- Dùng cho xe thuộc nhóm 87.03:"}
+{"id": "bieu:87060031#1", "text": "- - Dùng cho xe đua cỡ nhỏ và xe chơi gôn (kể cả xe golf buggies) và các loại xe tương tự"}
+{"id": "bieu:87060032#1", "text": "- - Dùng cho ô tô cứu thương"}
+{"id": "bieu:87060033#1", "text": "- - Dùng cho ô tô (bao gồm cả ô tô chở người có khoang chở hành lý chung (station wagons) và ô tô thể thao, nhưng không kể ô tô van)"}
+{"id": "bieu:87060034#1", "text": "- - Dùng cho xe được thiết kế đặc biệt để đi trên tuyết (SEN)"}
+{"id": "bieu:87060039#1", "text": "- - Loại khác"}
+{"id": "bieu:8706004#1", "text": "- Dùng cho xe thuộc nhóm 87.04:"}
+{"id": "bieu:87060041#1", "text": "- - Dùng cho xe có khối lượng toàn bộ theo thiết kế (SEN) không quá 24 tấn"}
+{"id": "bieu:87060042#1", "text": "- - Dùng cho xe có khối lượng toàn bộ theo thiết kế (SEN) trên 24 tấn"}
+{"id": "bieu:87060050#1", "text": "- Dùng cho xe thuộc nhóm 87.05"}
+{"id": "bieu:8707#1", "text": "Thân xe (kể cả ca-bin), dùng cho xe có động cơ thuộc các nhóm từ 87.01 đến 87.05"}
+{"id": "bieu:870710#1", "text": "- Dùng cho xe thuộc nhóm 87.03:"}
+{"id": "bieu:87071010#1", "text": "- - Dùng cho xe đua cỡ nhỏ và xe chơi gôn (kể cả xe golf buggies) và các loại xe tương tự"}
+{"id": "bieu:87071020#1", "text": "- - Dùng cho ô tô cứu thương"}
+{"id": "bieu:87071030#1", "text": "- - Dùng cho xe được thiết kế đặc biệt để đi trên tuyết"}
+{"id": "bieu:87071090#1", "text": "- - Loại khác"}
+{"id": "bieu:870790#1", "text": "- Loại khác:"}
+{"id": "bieu:8707901#1", "text": "- - Dùng cho xe thuộc nhóm 87.01:"}
+{"id": "bieu:87079011#1", "text": "- - - Cabin lái dùng cho xe thuộc phân nhóm 8701.21, 8701.22, 8701.23, 8701.24 hoặc 8701.29"}
+{"id": "bieu:87079019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8707902#1", "text": "- - Dùng cho xe thuộc nhóm 87.02:"}
+{"id": "bieu:87079021#1", "text": "- - - Dùng cho ô tô (bao gồm cả ô tô limousine kéo dài nhưng không bao gồm ô tô khách (1) (coaches, buses, minibuses) hoặc ô tô van)"}
+{"id": "bieu:87079029#1", "text": "- - - Loại khác"}
+{"id": "bieu:87079030#1", "text": "- - Dùng cho xe thuộc nhóm 87.05"}
+{"id": "bieu:87079040#1", "text": "- - Cabin lái dùng cho xe tự đổ được thiết kế để sử dụng trên các loại đường không phải đường quốc lộ"}
+{"id": "bieu:87079090#1", "text": "- - Loại khác"}
+{"id": "bieu:8708#1", "text": "Bộ phận và phụ kiện của xe có động cơ thuộc các nhóm từ 87.01 đến 87.05"}
+{"id": "bieu:870810#1", "text": "- Thanh chắn chống va đập (ba đờ xốc) và bộ phận của nó:"}
+{"id": "bieu:87081010#1", "text": "- - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87081090#1", "text": "- - Loại khác"}
+{"id": "bieu:87082#1", "text": "- Bộ phận và phụ kiện khác của thân xe (kể cả ca-bin):"}
+{"id": "bieu:870821#1", "text": "- - Dây đai an toàn"}
+{"id": "bieu:87082100#1", "text": "- - Dây đai an toàn"}
+{"id": "bieu:870822#1", "text": "- - Kính chắn gió phía trước (kính chắn gió), kính cửa phía sau và các kính cửa khác được mô tả tại Chú giải Phân nhóm 1 Chương này:"}
+{"id": "bieu:87082210#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87082220#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87082230#1", "text": "- - - Dùng cho xe thuộc nhóm 87.02, 87.04 hoặc 87.05"}
+{"id": "bieu:870829#1", "text": "- - Loại khác:"}
+{"id": "bieu:8708291#1", "text": "- - - Các bộ phận của cửa xe:"}
+{"id": "bieu:87082911#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87082915#1", "text": "- - - - Đỡ tay trên cửa xe dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87082916#1", "text": "- - - - Loại khác, dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87082917#1", "text": "- - - - Dùng cho xe thuộc phân nhóm 8704.10"}
+{"id": "bieu:87082918#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.02 hoặc xe khác thuộc nhóm 87.04"}
+{"id": "bieu:87082919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87082920#1", "text": "- - - Bộ phận của dây đai an toàn"}
+{"id": "bieu:8708299#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87082992#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:8708299:td1#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.03:"}
+{"id": "bieu:87082993#1", "text": "- - - - - Phụ kiện trang trí nội thất (SEN); chắn bùn"}
+{"id": "bieu:87082994#1", "text": "- - - - - Thanh chống nắp ca pô"}
+{"id": "bieu:87082995#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8708299:td2#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.02 hoặc 87.04:"}
+{"id": "bieu:87082996#1", "text": "- - - - - Phụ kiện trang trí nội thất (SEN); chắn bùn"}
+{"id": "bieu:87082997#1", "text": "- - - - - Thanh chống nắp ca pô"}
+{"id": "bieu:87082998#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87082999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870830#1", "text": "- Phanh và trợ lực phanh; bộ phận của nó:"}
+{"id": "bieu:87083010#1", "text": "- - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:8708302#1", "text": "- - Dùng cho xe thuộc nhóm 87.03:"}
+{"id": "bieu:87083021#1", "text": "- - - Phanh trống, phanh đĩa hoặc phanh hơi"}
+{"id": "bieu:87083029#1", "text": "- - - Loại khác"}
+{"id": "bieu:87083030#1", "text": "- - Phanh trống, phanh đĩa hoặc phanh hơi cho xe thuộc nhóm 87.02 hoặc 87.04"}
+{"id": "bieu:87083090#1", "text": "- - Loại khác"}
+{"id": "bieu:870840#1", "text": "- Hộp số và bộ phận của chúng:"}
+{"id": "bieu:8708401#1", "text": "- - Hộp số, chưa lắp hoàn chỉnh:"}
+{"id": "bieu:87084011#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87084013#1", "text": "- - - Dùng cho xe thuộc nhóm 87.04 hoặc 87.05"}
+{"id": "bieu:87084014#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87084019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708402#1", "text": "- - Hộp số, đã lắp ráp hoàn chỉnh:"}
+{"id": "bieu:87084025#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87084026#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87084027#1", "text": "- - - Dùng cho xe thuộc nhóm 87.04 hoặc 87.05"}
+{"id": "bieu:87084029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708409#1", "text": "- - Bộ phận:"}
+{"id": "bieu:87084091#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87084092#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87084099#1", "text": "- - - Loại khác"}
+{"id": "bieu:870850#1", "text": "- Cầu chủ động có vi sai, có hoặc không kèm theo chi tiết truyền lực khác, và các cầu bị động; các bộ phận của chúng:"}
+{"id": "bieu:8708501#1", "text": "- - Chưa lắp ráp hoàn chỉnh:"}
+{"id": "bieu:87085011#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87085013#1", "text": "- - - Dùng cho xe thuộc nhóm 87.04 hoặc 87.05"}
+{"id": "bieu:87085015#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87085019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708502#1", "text": "- - Đã lắp ráp hoàn chỉnh:"}
+{"id": "bieu:87085025#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87085026#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87085027#1", "text": "- - - Dùng cho xe thuộc nhóm 87.04 hoặc 87.05"}
+{"id": "bieu:87085029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708509#1", "text": "- - Bộ phận:"}
+{"id": "bieu:8708509:td1#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01:"}
+{"id": "bieu:87085091#1", "text": "- - - - Bánh răng vành khăn và bánh răng quả dứa (SEN)"}
+{"id": "bieu:87085092#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8708509:td2#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03:"}
+{"id": "bieu:87085094#1", "text": "- - - - Bánh răng vành khăn và bánh răng quả dứa (SEN)"}
+{"id": "bieu:87085095#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8708509:td3#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87085096#1", "text": "- - - - Bánh răng vành khăn và bánh răng quả dứa (SEN)"}
+{"id": "bieu:87085099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870870#1", "text": "- Cụm bánh xe và bộ phận và phụ kiện của chúng:"}
+{"id": "bieu:8708701#1", "text": "- - Ốp đầu trục bánh xe:"}
+{"id": "bieu:87087015#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87087016#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:8708701:td1#1", "text": "- - - Dùng cho xe thuộc nhóm 87.02 hoặc 87.04:"}
+{"id": "bieu:87087017#1", "text": "- - - - Dùng cho xe thuộc phân nhóm 8704.10"}
+{"id": "bieu:87087018#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87087019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708702#1", "text": "- - Bánh xe đã được lắp lốp:"}
+{"id": "bieu:87087021#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87087022#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87087023#1", "text": "- - - Dùng cho xe thuộc nhóm 87.02 hoặc 87.04 (trừ phân nhóm 8704.10)"}
+{"id": "bieu:87087029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708703#1", "text": "- - Bánh xe chưa được lắp lốp:"}
+{"id": "bieu:87087031#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87087032#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87087033#1", "text": "- - - Dùng cho xe tự đổ được thiết kế để sử dụng trên các loại đường không phải đường quốc lộ có khối lượng toàn bộ theo thiết kế (SEN) trên 45 tấn"}
+{"id": "bieu:87087034#1", "text": "- - - Dùng cho xe thuộc nhóm 87.02 hoặc xe khác thuộc nhóm 87.04"}
+{"id": "bieu:87087039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708709#1", "text": "- - Loại khác:"}
+{"id": "bieu:87087095#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87087096#1", "text": "- - - Dùng cho thuộc nhóm 87.02 hoặc 87.04"}
+{"id": "bieu:87087097#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87087099#1", "text": "- - - Loại khác"}
+{"id": "bieu:870880#1", "text": "- Hệ thống giảm chấn và bộ phận của nó (kể cả giảm sóc):"}
+{"id": "bieu:8708801#1", "text": "- - Hệ thống giảm chấn:"}
+{"id": "bieu:87088015#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87088016#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87088017#1", "text": "- - - Dùng cho xe thuộc phân nhóm 8704.10 hoặc nhóm 87.05"}
+{"id": "bieu:87088019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8708809#1", "text": "- - Bộ phận:"}
+{"id": "bieu:87088091#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87088092#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87088099#1", "text": "- - - Loại khác"}
+{"id": "bieu:87089#1", "text": "- Các bộ phận và phụ kiện khác:"}
+{"id": "bieu:870891#1", "text": "- - Két nước làm mát và bộ phận của chúng:"}
+{"id": "bieu:8708911#1", "text": "- - - Két nước làm mát:"}
+{"id": "bieu:87089115#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87089116#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:8708911:td1#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.02 hoặc 87.04:"}
+{"id": "bieu:87089117#1", "text": "- - - - - Dùng cho xe thuộc phân nhóm 8704.10"}
+{"id": "bieu:87089118#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:87089119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8708919#1", "text": "- - - Bộ phận:"}
+{"id": "bieu:87089191#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87089193#1", "text": "- - - - Nút xả(SEN) dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87089194#1", "text": "- - - - Nút xả(SEN) dùng cho xe thuộc nhóm 87.02 hoặc 87.04 (trừ loại thuộc phân nhóm 8704.10)"}
+{"id": "bieu:87089195#1", "text": "- - - - Loại khác, dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87089199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870892#1", "text": "- - Ống xả và bộ giảm thanh; bộ phận của chúng:"}
+{"id": "bieu:87089210#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87089220#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:8708925#1", "text": "- - - Dùng cho xe thuộc phân nhóm 8704.10:"}
+{"id": "bieu:87089251#1", "text": "- - - - Ống xả và bộ giảm thanh"}
+{"id": "bieu:87089252#1", "text": "- - - - Bộ phận (SEN)"}
+{"id": "bieu:8708926#1", "text": "- - - Dùng cho xe thuộc nhóm 87.02 hoặc xe khác thuộc nhóm 87.04:"}
+{"id": "bieu:87089261#1", "text": "- - - - Ống xả và bộ giảm thanh"}
+{"id": "bieu:87089262#1", "text": "- - - - Bộ phận (SEN)"}
+{"id": "bieu:87089290#1", "text": "- - - Loại khác"}
+{"id": "bieu:870893#1", "text": "- - Bộ ly hợp và các bộ phận của nó:"}
+{"id": "bieu:87089350#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87089360#1", "text": "- - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87089370#1", "text": "- - - Dùng cho xe thuộc nhóm 87.04 hoặc 87.05"}
+{"id": "bieu:87089390#1", "text": "- - - Loại khác"}
+{"id": "bieu:870894#1", "text": "- - Vô lăng, trụ lái và cơ cấu lái; bộ phận của chúng:"}
+{"id": "bieu:8708941#1", "text": "- - - Vô lăng lắp với túi khí hoàn chỉnh:"}
+{"id": "bieu:87089411#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87089419#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8708949#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87089494#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.01"}
+{"id": "bieu:87089495#1", "text": "- - - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87089499#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870895#1", "text": "- - Túi khí an toàn lắp với hệ thống bơm phồng; bộ phận của nó:"}
+{"id": "bieu:87089510#1", "text": "- - - Túi khí an toàn lắp với hệ thống bơm phồng"}
+{"id": "bieu:87089590#1", "text": "- - - Bộ phận"}
+{"id": "bieu:870899#1", "text": "- - Loại khác:"}
+{"id": "bieu:8708991#1", "text": "- - - Dùng cho xe thuộc nhóm 87.01:"}
+{"id": "bieu:87089911#1", "text": "- - - - Thùng nhiên liệu chưa lắp ráp; khung giá đỡ động cơ"}
+{"id": "bieu:87089919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:870899:td1#1", "text": "- - - Dùng cho xe thuộc nhóm 87.02, 87.03 hoặc 87.04:"}
+{"id": "bieu:8708992#1", "text": "- - - - Thùng nhiên liệu và bộ phận của chúng:"}
+{"id": "bieu:87089921#1", "text": "- - - - - Thùng nhiên liệu"}
+{"id": "bieu:87089924#1", "text": "- - - - - Nửa dưới của thùng nhiên liệu; nắp đậy thùng nhiên liệu; ống dẫn của thùng nhiên liệu (filler pipes); ống dẫn hướng có đầu nối với bình nhiên liệu (filler hose); đai giữ bình nhiên liệu (SEN)"}
+{"id": "bieu:87089925#1", "text": "- - - - - Các bộ phận khác (SEN)"}
+{"id": "bieu:87089930#1", "text": "- - - - Chân ga (bàn đạp ga), chân phanh (bàn đạp phanh) hoặc chân côn (bàn đạp côn)"}
+{"id": "bieu:87089940#1", "text": "- - - - Giá đỡ hoặc khay đỡ bình ắc quy và khung của nó"}
+{"id": "bieu:87089950#1", "text": "- - - - Tấm hướng luồng khí tản nhiệt (SEN)"}
+{"id": "bieu:8708996#1", "text": "- - - - Khung xe hoặc các bộ phận của chúng:"}
+{"id": "bieu:87089961#1", "text": "- - - - - Dùng cho xe thuộc nhóm 87.02"}
+{"id": "bieu:87089962#1", "text": "- - - - - Dùng cho xe thuộc nhóm 87.03"}
+{"id": "bieu:87089963#1", "text": "- - - - - Dùng cho xe thuộc nhóm 87.04"}
+{"id": "bieu:87089970#1", "text": "- - - - Khung giá đỡ động cơ"}
+{"id": "bieu:87089980#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8708999#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87089991#1", "text": "- - - - Thùng nhiên liệu chưa lắp ráp; khung giá đỡ động cơ"}
+{"id": "bieu:87089999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8709#1", "text": "Xe vận chuyển, loại tự hành, không lắp kèm thiết bị nâng hạ hoặc cặp giữ, thuộc loại dùng trong nhà máy, kho hàng, bến cảng hoặc sân bay để vận chuyển hàng hóa trong phạm vi hẹp; xe kéo loại sử dụng trong sân ga, ke ga đường sắt (*); bộ phận của các loại xe kể trên"}
+{"id": "bieu:87091#1", "text": "- Xe:"}
+{"id": "bieu:870911#1", "text": "- - Loại chạy điện"}
+{"id": "bieu:87091100#1", "text": "- - Loại chạy điện"}
+{"id": "bieu:870919#1", "text": "- - Loại khác"}
+{"id": "bieu:87091900#1", "text": "- - Loại khác"}
+{"id": "bieu:870990#1", "text": "- Các bộ phận"}
+{"id": "bieu:87099000#1", "text": "- Các bộ phận"}
+{"id": "bieu:8710#1", "text": "Xe tăng và các loại xe chiến đấu bọc thép khác, loại cơ giới, có hoặc không lắp kèm vũ khí, và bộ phận của các loại xe này"}
+{"id": "bieu:871000#1", "text": "Xe tăng và các loại xe chiến đấu bọc thép khác, loại cơ giới, có hoặc không lắp kèm vũ khí, và bộ phận của các loại xe này"}
+{"id": "bieu:87100000#1", "text": "Xe tăng và các loại xe chiến đấu bọc thép khác, loại cơ giới, có hoặc không lắp kèm vũ khí, và bộ phận của các loại xe này"}
+{"id": "bieu:8711#1", "text": "Mô tô (kể cả xe gắn máy có bàn đạp (moped)) và xe đạp có gắn động cơ phụ trợ, có hoặc không có thùng xe bên cạnh; thùng xe có bánh (side-cars)"}
+{"id": "bieu:871110#1", "text": "- Loại sử dụng động cơ đốt trong kiểu piston dung tích xi lanh không quá 50 cc:"}
+{"id": "bieu:8711101#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87111012#1", "text": "- - - Xe gắn máy có bàn đạp (moped) hoặc xe đạp có động cơ"}
+{"id": "bieu:87111014#1", "text": "- - - Xe \"powered kick scooter\"; xe “pocket motorcycle” (SEN)"}
+{"id": "bieu:87111015#1", "text": "- - - Xe mô tô và xe scooter khác"}
+{"id": "bieu:87111019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8711109#1", "text": "- - Loại khác:"}
+{"id": "bieu:87111092#1", "text": "- - - Xe gắn máy có bàn đạp (moped) hoặc xe đạp có động cơ"}
+{"id": "bieu:87111094#1", "text": "- - - Xe \"powered kick scooter\"; xe “pocket motorcycle” (SEN)"}
+{"id": "bieu:87111095#1", "text": "- - - Xe mô tô và xe scooter khác"}
+{"id": "bieu:87111099#1", "text": "- - - Loại khác"}
+{"id": "bieu:871120#1", "text": "- Loại sử dụng động cơ đốt trong kiểu piston dung tích xi lanh trên 50 cc nhưng không quá 250 cc:"}
+{"id": "bieu:8711201#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87112011#1", "text": "- - - Xe mô tô địa hình (SEN)"}
+{"id": "bieu:87112012#1", "text": "- - - Xe gắn máy có bàn đạp (moped) hoặc xe đạp có động cơ"}
+{"id": "bieu:87112013#1", "text": "- - - Xe “pocket motorcycle” (SEN)"}
+{"id": "bieu:8711201:td1#1", "text": "- - - Xe mô tô khác (có hoặc không có thùng xe bên cạnh), kể cả xe scooter:"}
+{"id": "bieu:87112014#1", "text": "- - - - Dung tích xi lanh trên 150 cc nhưng không quá 200 cc"}
+{"id": "bieu:87112015#1", "text": "- - - - Dung tích xi lanh trên 200 cc nhưng không quá 250 cc"}
+{"id": "bieu:87112016#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87112019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8711209#1", "text": "- - Loại khác:"}
+{"id": "bieu:87112091#1", "text": "- - - Xe mô tô địa hình (SEN)"}
+{"id": "bieu:87112092#1", "text": "- - - Xe gắn máy có bàn đạp (moped) hoặc xe đạp có động cơ"}
+{"id": "bieu:87112093#1", "text": "- - - Xe “pocket motorcycle” (SEN)"}
+{"id": "bieu:8711209:td1#1", "text": "- - - Xe mô tô khác (có hoặc không có thùng xe bên cạnh), kể cả xe scooter:"}
+{"id": "bieu:87112094#1", "text": "- - - - Dung tích xi lanh trên 150 cc nhưng không quá 200 cc"}
+{"id": "bieu:87112095#1", "text": "- - - - Dung tích xi lanh trên 200 cc nhưng không quá 250 cc"}
+{"id": "bieu:87112096#1", "text": "- - - - Loại khác"}
+{"id": "bieu:87112099#1", "text": "- - - Loại khác"}
+{"id": "bieu:871130#1", "text": "- Loại sử dụng động cơ đốt trong kiểu piston dung tích xi lanh trên 250 cc nhưng không quá 500 cc:"}
+{"id": "bieu:8711301#1", "text": "- - Xe mô tô địa hình (SEN):"}
+{"id": "bieu:87113011#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87113019#1", "text": "- - - Loại khác"}
+{"id": "bieu:87113030#1", "text": "- - Loại khác, dạng CKD (SEN)"}
+{"id": "bieu:87113090#1", "text": "- - Loại khác"}
+{"id": "bieu:871140#1", "text": "- Loại sử dụng động cơ đốt trong kiểu piston dung tích xi lanh trên 500 cc nhưng không quá 800 cc:"}
+{"id": "bieu:8711401#1", "text": "- - Xe mô tô địa hình (SEN):"}
+{"id": "bieu:87114011#1", "text": "- - - Dạng CKD (SEN)"}
+{"id": "bieu:87114019#1", "text": "- - - Loại khác (SEN)"}
+{"id": "bieu:87114020#1", "text": "- - Loại khác, dạng CKD (SEN)"}
+{"id": "bieu:87114090#1", "text": "- - Loại khác"}
+{"id": "bieu:871150#1", "text": "- Loại sử dụng động cơ đốt trong kiểu piston dung tích xi lanh trên 800 cc:"}
+{"id": "bieu:87115020#1", "text": "- - Dạng CKD (SEN)"}
+{"id": "bieu:87115090#1", "text": "- - Loại khác"}
+{"id": "bieu:871160#1", "text": "- Loại dùng động cơ điện để tạo động lực:"}
+{"id": "bieu:8711601#1", "text": "- - Dạng CKD (SEN):"}
+{"id": "bieu:87116011#1", "text": "- - - Xe đạp"}
+{"id": "bieu:87116012#1", "text": "- - - Xe \"kick scooter\"; xe tự cân bằng \"self-balancing cycle\"; xe \"pocket motorcycle” (SEN)"}
+{"id": "bieu:87116013#1", "text": "- - - Xe mô tô khác"}
+{"id": "bieu:87116019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8711609#1", "text": "- - Loại khác:"}
+{"id": "bieu:87116092#1", "text": "- - - Xe \"kick scooter\"; xe tự cân bằng \"self-balancing cycle\"; xe \"pocket motorcycle” (SEN)"}
+{"id": "bieu:87116093#1", "text": "- - - Xe mô tô khác"}
+{"id": "bieu:87116094#1", "text": "- - - Xe đạp, có động cơ điện phụ trợ không quá 250 W và tốc độ tối đa không quá 25 km/h"}
+{"id": "bieu:87116095#1", "text": "- - - Xe đạp khác"}
+{"id": "bieu:87116099#1", "text": "- - - Loại khác"}
+{"id": "bieu:871190#1", "text": "- Loại khác:"}
+{"id": "bieu:87119040#1", "text": "- - Thùng xe có bánh (side-cars)"}
+{"id": "bieu:87119060#1", "text": "- - Loại khác, dạng CKD (SEN)"}
+{"id": "bieu:87119090#1", "text": "- - Loại khác"}
+{"id": "bieu:8712#1", "text": "Xe đạp hai bánh và xe đạp khác (kể cả xe xích lô ba bánh chở hàng), không lắp động cơ"}
+{"id": "bieu:871200#1", "text": "Xe đạp hai bánh và xe đạp khác (kể cả xe xích lô ba bánh chở hàng), không lắp động cơ"}
+{"id": "bieu:87120010#1", "text": "- Xe đạp đua"}
+{"id": "bieu:87120020#1", "text": "- Xe đạp được thiết kế dành cho trẻ em (SEN)"}
+{"id": "bieu:87120030#1", "text": "- Xe đạp khác"}
+{"id": "bieu:87120090#1", "text": "- Loại khác"}
+{"id": "bieu:8713#1", "text": "Các loại xe dành cho người tàn tật, có hoặc không lắp động cơ hoặc cơ cấu đẩy cơ khí khác"}
+{"id": "bieu:871310#1", "text": "- Loại không có cơ cấu đẩy cơ khí"}
+{"id": "bieu:87131000#1", "text": "- Loại không có cơ cấu đẩy cơ khí"}
+{"id": "bieu:871390#1", "text": "- Loại khác"}
+{"id": "bieu:87139000#1", "text": "- Loại khác"}
+{"id": "bieu:8714#1", "text": "Bộ phận và phụ kiện của xe thuộc các nhóm từ 87.11 đến 87.13"}
+{"id": "bieu:871410#1", "text": "- Của mô tô (kể cả xe gắn máy có bàn đạp (moped)):"}
+{"id": "bieu:87141010#1", "text": "- - Yên xe"}
+{"id": "bieu:87141020#1", "text": "- - Nan hoa và ốc bắt đầu nan hoa"}
+{"id": "bieu:87141030#1", "text": "- - Khung và càng xe kể cả càng xe cơ cấu ống lồng, giảm xóc và các bộ phận của chúng"}
+{"id": "bieu:87141040#1", "text": "- - Bánh răng (gearing), hộp số, bộ ly hợp và các thiết bị truyền động khác và bộ phận của chúng"}
+{"id": "bieu:87141050#1", "text": "- - Vành bánh xe"}
+{"id": "bieu:87141060#1", "text": "- - Phanh và bộ phận của chúng"}
+{"id": "bieu:87141070#1", "text": "- - Giảm thanh (muffers) và các bộ phận của chúng"}
+{"id": "bieu:87141090#1", "text": "- - Loại khác"}
+{"id": "bieu:871420#1", "text": "- Của xe dành cho người tàn tật:"}
+{"id": "bieu:8714201#1", "text": "- - Bánh xe đẩy (castor):"}
+{"id": "bieu:87142011#1", "text": "- - - Có đường kính (kể cả lốp) trên 75 mm nhưng không quá 100 mm, với điều kiện là chiều rộng của bánh xe hoặc lốp lắp vào không dưới 30 mm"}
+{"id": "bieu:87142012#1", "text": "- - - Có đường kính (kể cả lốp) trên 100 mm nhưng không quá 250 mm, với điều kiện là chiều rộng của bánh xe hoặc lốp lắp vào không dưới 30 mm"}
+{"id": "bieu:87142019#1", "text": "- - - Loại khác"}
+{"id": "bieu:87142090#1", "text": "- - Loại khác"}
+{"id": "bieu:87149#1", "text": "- Loại khác:"}
+{"id": "bieu:871491#1", "text": "- - Khung xe và càng xe, và các bộ phận của chúng:"}
+{"id": "bieu:87149110#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"}
+{"id": "bieu:8714919#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87149191#1", "text": "- - - - Bộ phận của càng xe đạp"}
+{"id": "bieu:87149199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:871492#1", "text": "- - Vành bánh xe và nan hoa:"}
+{"id": "bieu:87149210#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"}
+{"id": "bieu:87149290#1", "text": "- - - Loại khác"}
+{"id": "bieu:871493#1", "text": "- - Moay ơ, trừ moay ơ kèm phanh (coaster braking hub) và phanh moay ơ, và líp xe:"}
+{"id": "bieu:87149310#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"}
+{"id": "bieu:87149390#1", "text": "- - - Loại khác"}
+{"id": "bieu:871494#1", "text": "- - Phanh, kể cả moay ơ kèm phanh (coaster braking hub) và phanh moay ơ, và các bộ phận của chúng:"}
+{"id": "bieu:87149410#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"}
+{"id": "bieu:87149490#1", "text": "- - - Loại khác"}
+{"id": "bieu:871495#1", "text": "- - Yên xe:"}
+{"id": "bieu:87149510#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"}
+{"id": "bieu:87149590#1", "text": "- - - Loại khác"}
+{"id": "bieu:871496#1", "text": "- - Pê đan và đùi đĩa, và bộ phận của chúng:"}
+{"id": "bieu:87149610#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20 (SEN)"}
+{"id": "bieu:87149690#1", "text": "- - - Loại khác"}
+{"id": "bieu:871499#1", "text": "- - Loại khác:"}
+{"id": "bieu:8714991#1", "text": "- - - Dùng cho xe đạp thuộc phân nhóm 8712.00.20:"}
+{"id": "bieu:87149911#1", "text": "- - - - Tay lái, cọc lái, chắn bùn, tấm phản quang (1), giá đỡ, cáp điều khiển, giá hoặc vấu bắt đèn; phụ kiện khác (SEN)"}
+{"id": "bieu:87149912#1", "text": "- - - - Bánh xích và trục khuỷu; bộ phận khác (SEN)"}
+{"id": "bieu:8714999#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87149991#1", "text": "- - - - Tay lái, cọc lái, chắn bùn, tấm phản quang (1), giá đỡ, cáp điều khiển, giá hoặc vấu bắt đèn; phụ kiện khác (SEN)"}
+{"id": "bieu:87149993#1", "text": "- - - - Ốc bắt đầu nan hoa"}
+{"id": "bieu:87149994#1", "text": "- - - - Bánh xích và trục khuỷu; bộ phận khác (SEN)"}
+{"id": "bieu:8715#1", "text": "Xe đẩy trẻ em và bộ phận của chúng"}
+{"id": "bieu:871500#1", "text": "Xe đẩy trẻ em và bộ phận của chúng"}
+{"id": "bieu:87150000#1", "text": "Xe đẩy trẻ em và bộ phận của chúng"}
+{"id": "bieu:8716#1", "text": "Rơ-moóc và sơ mi rơ-moóc; xe khác, không có cơ cấu đẩy cơ khí; các bộ phận của chúng"}
+{"id": "bieu:871610#1", "text": "- Rơ-moóc và sơ mi rơ-moóc loại nhà lưu động, dùng làm nhà ở hoặc cắm trại"}
+{"id": "bieu:87161000#1", "text": "- Rơ-moóc và sơ mi rơ-moóc loại nhà lưu động, dùng làm nhà ở hoặc cắm trại"}
+{"id": "bieu:871620#1", "text": "- Rơ-moóc và sơ mi rơ-moóc loại tự bốc hoặc dỡ hàng dùng trong nông nghiệp"}
+{"id": "bieu:87162000#1", "text": "- Rơ-moóc và sơ mi rơ-moóc loại tự bốc hoặc dỡ hàng dùng trong nông nghiệp"}
+{"id": "bieu:87163#1", "text": "- Rơ-moóc và sơ mi rơ-moóc khác dùng để vận chuyển hàng hóa:"}
+{"id": "bieu:871631#1", "text": "- - Rơ-moóc và sơ mi rơ-moóc gắn xi téc"}
+{"id": "bieu:87163100#1", "text": "- - Rơ-moóc và sơ mi rơ-moóc gắn xi téc"}
+{"id": "bieu:871639#1", "text": "- - Loại khác:"}
+{"id": "bieu:87163940#1", "text": "- - - Rơ-moóc và sơ mi rơ-moóc dùng trong nông nghiệp"}
+{"id": "bieu:8716399#1", "text": "- - - Loại khác:"}
+{"id": "bieu:87163991#1", "text": "- - - - Có khối lượng hàng chuyên chở theo thiết kế (payload) trên 200 tấn"}
+{"id": "bieu:87163999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:871640#1", "text": "- Rơ-moóc và sơ mi rơ-moóc khác"}
+{"id": "bieu:87164000#1", "text": "- Rơ-moóc và sơ mi rơ-moóc khác"}
+{"id": "bieu:871680#1", "text": "- Xe khác:"}
+{"id": "bieu:87168010#1", "text": "- - Xe kéo và xe đẩy, xe kéo, xe đẩy bằng tay để chở hàng và các loại xe tương tự được vận hành bằng tay sử dụng trong các nhà máy hoặc phân xưởng, trừ xe cút kít"}
+{"id": "bieu:87168020#1", "text": "- - Xe cút kít"}
+{"id": "bieu:87168090#1", "text": "- - Loại khác"}
+{"id": "bieu:871690#1", "text": "- Bộ phận:"}
+{"id": "bieu:8716901#1", "text": "- - Dùng cho xe rơ-moóc và sơ mi rơ-moóc:"}
+{"id": "bieu:87169013#1", "text": "- - - Dùng cho hàng hóa thuộc phân nhóm 8716.20"}
+{"id": "bieu:87169019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8716902#1", "text": "- - Của xe thuộc phân nhóm 8716.80.10 hoặc 8716.80.20:"}
+{"id": "bieu:87169021#1", "text": "- - - Bánh xe đẩy (castor), có đường kính (kể cả lốp) trên 100 mm nhưng không quá 250 mm với điều kiện là chiều rộng của bánh xe hoặc lốp lắp vào không nhỏ hơn 30 mm"}
+{"id": "bieu:87169022#1", "text": "- - - Bánh xe đẩy (castor), có đường kính (kể cả lốp) trên 75 mm nhưng không quá 100 mm, hoặc hơn 250 mm với điều kiện là chiều rộng của bánh xe hoặc lốp lắp vào không nhỏ hơn 30 mm"}
+{"id": "bieu:87169023#1", "text": "- - - Loại khác, dùng cho các loại xe thuộc phân nhóm 8716.80.10"}
+{"id": "bieu:87169024#1", "text": "- - - Loại khác, dùng cho các loại xe thuộc phân nhóm 8716.80.20"}
+{"id": "bieu:8716909#1", "text": "- - Dùng cho các loại xe khác:"}
+{"id": "bieu:87169094#1", "text": "- - - Nan hoa và ốc bắt đầu nan hoa"}
+{"id": "bieu:87169095#1", "text": "- - - Bánh xe đẩy (castor), có đường kính (kể cả lốp) trên 100 mm nhưng không quá 250 mm với điều kiện là chiều rộng của bánh xe hoặc lốp lắp vào không nhỏ hơn 30 mm"}
+{"id": "bieu:87169096#1", "text": "- - - Bánh xe đẩy (castor), có đường kính (kể cả lốp) trên 75 mm nhưng không quá 100 mm, hoặc hơn 250 mm với điều kiện là chiều rộng của bánh xe hoặc lốp lắp vào không nhỏ hơn 30 mm"}
+{"id": "bieu:87169099#1", "text": "- - - Loại khác"}
